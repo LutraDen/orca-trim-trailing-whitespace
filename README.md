@@ -9,7 +9,7 @@ Remove spaces and tabs at the end of every line when you explicitly save a text 
 Requires Orca 1.4.248 or later. Run this in a terminal with the Orca CLI installed.
 
 ```sh
-orca plugin install LutraPix/orca-trim-trailing-whitespace@v0.1.0
+orca plugin install LutraDen/orca-trim-trailing-whitespace@v0.1.0
 ```
 
 Orca asks for approval because the plugin runs a Node.js worker with your user account’s permissions. Review [the worker](src/worker.ts) and the permissions, then run the approval command Orca prints if you trust the release. The worker only transforms the text Orca passes to it. It makes no network requests and writes no files itself.
