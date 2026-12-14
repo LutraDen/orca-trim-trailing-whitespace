@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 2,
+  "id": "trim-trailing-whitespace",
+  "name": "Trim Trailing Whitespace",
+  "version": "0.1.0",
+  "description": "Trim spaces and tabs at line ends on explicit text saves.",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "hooks": [
+      {
+        "event": "editor.save.before",
+        "onError": "pass"
+      }
+    ]
+  }
+}
