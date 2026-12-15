@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "trim-trailing-whitespace",
   "name": "Trim Trailing Whitespace",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Trim spaces and tabs at line ends on explicit text saves.",
   "engines": {
     "orca": ">=1.4.248"
@@ -17,5 +17,23 @@
         "onError": "pass"
       }
     ]
-  }
+  },
+  "author": {
+    "name": "LutraPix",
+    "url": "https://github.com/LutraPix"
+  },
+  "repository": "https://github.com/LutraDen/orca-trim-trailing-whitespace",
+  "license": "MIT",
+  "icon": "images/icon.webp",
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "Trim Trailing Whitespace by LutraDen. A pixel otter sweeps stray spaces from a cave workshop."
+  },
+  "screenshots": [
+    {
+      "path": "images/before-after.png",
+      "alt": "Before and after saving a Python function. Trailing spaces and a tab disappear, the blank line remains, and indentation stays at four spaces.",
+      "caption": "Illustrated example. Gold marks show spaces and tabs removed on explicit save."
+    }
+  ]
 }
